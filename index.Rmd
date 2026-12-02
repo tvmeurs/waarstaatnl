@@ -1,0 +1,65 @@
+---
+pagetitle: "Waar staat Nederland?"
+lang: nl
+logo: "assets/img/tilburg-university-logo.svg"
+logo2: "assets/img/logo-2.png"
+logo2-alt: "Cronos"
+body-class: page-home
+output:
+  html_document:
+    template: assets/template.html
+    css: assets/style.css
+    theme: null
+    highlight: null
+    mathjax: null
+    section_divs: false
+    self_contained: false
+    lib_dir: assets/lib
+    md_extensions: -smart-tex_math_single_backslash-tex_math_dollars
+---
+
+```{r setup, include=FALSE}
+# Background image of the hero section (top of the page).
+# Put the final image in assets/img/ and change this path.
+hero_image <- "assets/img/hero.jpg"
+```
+
+::: {.hero style="background-image: url('`r hero_image`');"}
+::: {.hero-card}
+# Waar staat Nederland?
+
+Welkom bij de vragenlijst *Waar staat Nederland?*
+
+Meer informatie over de vragenlijst en uw deelname vindt u verderop deze pagina.
+:::
+:::
+
+::: {.sections}
+
+::: {.info-section}
+## Over *Waar staat Nederland?*
+
+::: {.prose}
+*Waar staat Nederland?* is benieuwd naar de meningen van een zorgvuldig gekozen groep mensen over belangrijke onderwerpen zoals klimaatverandering, politiek, internetgebruik, gezondheidsbeleid en immigratie. Inzichten uit dit onderzoek zullen onderzoekers en beleidsmakers helpen om inzicht te krijgen in de belangrijkste onderwerpen die het leven in Nederland beïnvloeden.
+
+Het onderzoek omvat twee vragenlijsten van ongeveer 25-30 minuten, verspreid over het jaar. De eerste start in februari 2027. Bij elke uitnodigingsbrief zit een klein bedankje voor uw deelname.
+:::
+:::
+
+::: {.info-section}
+## Hulp nodig?
+
+::: {.prose}
+Als u vragen hebt, kunt u contact opnemen met \[telefoonnummer\], of via \[e-mailadres\]
+:::
+:::
+
+::: {.info-section}
+## Bescherming van uw gegevens
+
+::: {.prose}
+De gegevens van deelnemers aan het onderzoek worden met de grootst mogelijke vertrouwelijkheid behandeld, in overeenstemming met de Algemene verordening gegevensbescherming (AVG) en de nationale wetgeving inzake gegevensbescherming. Contactgegevens (zoals e-mailadres of telefoonnummer) worden uitsluitend gebruikt om met deelnemers te communiceren over de enquêtes. U kunt ook de privacyverklaring voor deelnemers aan het onderzoek raadplegen via [deze pagina](gegevensbescherming.html). Meer informatie over privacy en gegevensbescherming is te vinden op [www.europeansocialsurvey.org/about/privacy-and-data-protection/survey-participants](https://www.europeansocialsurvey.org/about/privacy-and-data-protection/survey-participants){target="_blank" rel="noopener"}
+:::
+:::
+
+:::

@@ -1,0 +1,48 @@
+---
+pagetitle: "Gegevensbescherming – Waar staat Nederland?"
+lang: nl
+logo: "assets/img/tilburg-university-logo.svg"
+logo2: "assets/img/logo-2.png"
+logo2-alt: "Cronos"
+body-class: page-privacy
+output:
+  html_document:
+    template: assets/template.html
+    css: assets/style.css
+    theme: null
+    highlight: null
+    mathjax: null
+    section_divs: false
+    self_contained: false
+    lib_dir: assets/lib
+    md_extensions: -smart-tex_math_single_backslash-tex_math_dollars
+---
+
+:::: privacy
+# Gegevensbescherming
+
+::: prose
+## Over ons
+
+Het European Social Survey ERIC (European Research Infrastructure Consortium) is verantwoordelijk voor de European Social Survey (ESS). De ESS wordt elke twee jaar uitgevoerd in ongeveer 30 andere landen in Europa. Er worden vragen gesteld over de houding van mensen, levensgebeurtenissen, het gebied waarin ze wonen en feitelijke vragen. De verzamelde informatie wordt samengevoegd en de ESS-resultaten worden vergeleken voor alle deelnemende landen. Het ESS ERIC heeft overeenkomsten met alle organisaties die betrokken zijn bij de ESS over hoe uw persoonsgegevens worden gebruikt.
+
+Het beschermen van uw persoonsgegevens is belangrijk voor ons en op deze pagina wordt uitgelegd wat we doen en wat uw rechten zijn.
+
+Als u jonger bent dan 16 jaar op het moment dat u het onderzoek invult, hebt u toestemming van een ouder of voogd nodig om deel te nemen. Deze persoon kan vragen om de papieren vragenlijst van tevoren te zien, zodat bekend is welke vragen er gesteld gaan worden.
+
+### 1. Welke informatie over u gebruiken we?
+
+Alles waarmee u geïdentificeerd kunt worden, wordt beschouwd als ‘persoonsgegevens’ en is wettelijk beschermd. Hieronder vallen uw naam, adres en andere contactgegevens. Sommige soorten informatie staan bekend als bijzondere persoonsgegevens (zoals informatie over uw gezondheid, lidmaatschap van een vakbond, politieke opvattingen). ESS verzamelt al deze soorten persoonsgegevens.
+
+Als u ervoor kiest om niet deel te nemen aan het onderzoek, kan informatie over de reden hiervoor worden verzameld, bijvoorbeeld als er een taalbarrière is..
+
+Als u de vragenlijst online start maar niet afmaakt, gebruiken we de informatie die u verstrekt, tenzij u ons vraagt dat niet te doen (zie paragraaf 6. Uw rechten, hieronder).
+
+### 2. Hoe hebben we uw contactgegevens verkregen?
+
+Uw naam is willekeurig geselecteerd uit de basisregistratie personen (BRP) om deel te nemen aan het onderzoek. We moeten willekeurig personen van 15 jaar of ouder selecteren voor deelname aan het onderzoek. Dit helpt om ervoor te zorgen dat we een representatieve steekproef krijgen, dat wil zeggen, een steekproef die de meningen van de verschillende groepen in Nederland omvat.
+
+Afhankelijk van hoe u de vragenlijst invult, kunnen we verschillende informatie verzamelen – u wordt uitgenodigd om de ESS online of op papier in te vullen.\
+Als u ervoor kiest om de vragenlijst online in te vullen, verzamelen we wat extra informatie. Bijvoorbeeld hoe lang u erover deed om elke vraag te beantwoorden en het type apparaat dat u gebruikte om de vragenlijst in te vullen. Dit helpt ons meer te weten te komen over de ervaring van mensen bij het invullen van de vragenlijst en kan een reden zijn om in de toekomst dingen te wijzigingen. Het IP-adres van uw apparaat wordt vastgelegd als u de vragenlijst invult, maar wordt geanonimiseerd, dat wil zeggen dat er in de verzamelde gegevens geen informatie is die dit apparaat aan u koppelt.
+:::
+::::

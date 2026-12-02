@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!--
+  Minimal Pandoc HTML template used by both .Rmd files.
+  It replaces the default R Markdown (Bootstrap) layout so the pages
+  only contain our own markup and assets/style.css. R Markdown's own
+  JavaScript helpers (header-includes) are deliberately not loaded:
+  the site is plain HTML + CSS, without scripts.
+-->
+<html lang="$if(lang)$$lang$$else$nl$endif$">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+$if(description-meta)$
+  <meta name="description" content="$description-meta$">
+$endif$
+  <title>$pagetitle$</title>
+$for(css)$
+  <link rel="stylesheet" href="$css$">
+$endfor$
+</head>
+<body class="$if(body-class)$$body-class$$endif$">
+
+<header class="site-header">
+  <a class="site-logo" href="index.html">
+    <img src="$if(logo)$$logo$$else$assets/img/tilburg-university-logo.svg$endif$" alt="Tilburg University">
+  </a>
+$if(logo2)$
+  <img class="site-logo-2" src="$logo2$" alt="$logo2-alt$">
+$endif$
+</header>
+
+<main>
+$body$
+</main>
+
+</body>
+</html>
