@@ -218,3 +218,11 @@ a:hover, a:focus-visible { text-decoration-thickness: 2px; }
   .site-logo-2 { height: 38px; }
   .site-header { gap: 20px; }
 }
+
+.funding {
+    max-width: var(--page-max);
+    margin: 0 auto;
+    padding: 0 var(--gutter) 40px;
+    font-size: 13px;
+    margin-top: -150px;
+}
