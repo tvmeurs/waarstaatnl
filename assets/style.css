@@ -195,11 +195,6 @@ a:hover, a:focus-visible { text-decoration-thickness: 2px; }
     background-size: 100% auto;
     background-position: top center;
     padding: calc(66.75vw + 8px) var(--gutter) 0;
-
-       .funding {
-    padding: 0 var(--gutter) 40px;
-    margin-top: 64px;
-  }
   }
   .hero::before { display: none; }
   .hero-card { width: 100%; padding: 24px 0 0; border-radius: 0; }
@@ -222,12 +217,4 @@ a:hover, a:focus-visible { text-decoration-thickness: 2px; }
   .site-logo img { height: 44px; }
   .site-logo-2 { height: 38px; }
   .site-header { gap: 20px; }
-}
-
-.funding {
-    max-width: var(--page-max);
-    margin: 0 auto;
-    padding: 0 30px 40px 494px;
-    font-size: 13px;
-    margin-top: 50px;
 }
