@@ -222,7 +222,7 @@ a:hover, a:focus-visible { text-decoration-thickness: 2px; }
 .funding {
     max-width: var(--page-max);
     margin: 0 auto;
-    padding: 0 calc(var(--gutter) + 464px) 40px;
+    padding: 0 30px 40px 494px;
     font-size: 13px;
-    margin-top: 75px;
+    margin-top: 50px;
 }
