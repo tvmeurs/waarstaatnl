@@ -195,6 +195,11 @@ a:hover, a:focus-visible { text-decoration-thickness: 2px; }
     background-size: 100% auto;
     background-position: top center;
     padding: calc(66.75vw + 8px) var(--gutter) 0;
+
+       .funding {
+    padding: 0 var(--gutter) 40px;
+    margin-top: 64px;
+  }
   }
   .hero::before { display: none; }
   .hero-card { width: 100%; padding: 24px 0 0; border-radius: 0; }
